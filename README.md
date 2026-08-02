@@ -1,4 +1,4 @@
-# Blog Writing Crew
+# AI Blog Writing Crew
 
 Single-file CrewAI project. 3 AI agents plan, write, edit blog post from one topic, using Gemini.
 
@@ -13,8 +13,8 @@ Agents: Content Strategist -> Blog Writer -> Editor. Sequential process. Output 
 
 **Option A — Git**
 ```bash
-git https://github.com/VaddiMaithresh-16/Blog-Writer-Crew.git
-cd blog-writing-crew
+git https://github.com/VaddiMaithresh-16/Ai-Blog-Writer-Crew.git
+cd AI-Blog-Writer-Crew
 ```
 
 **Option B — ZIP**
