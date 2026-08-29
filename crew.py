@@ -11,13 +11,10 @@ from crewai import Agent, Crew, LLM, Process, Task
 
 load_dotenv()
 
-MODEL_NAME = os.getenv("MODEL_NAME", "gemini/gemini-3.1-flash-lite")
+MODEL_NAME = os.getenv("MODEL_NAME", "gemini/gemini-2.5-flash")
 OUTPUT_DIR = Path("output")
 
 GEMINI_API_KEY = os.getenv("GEMINI_API_KEY")
-if not GEMINI_API_KEY:
-    print("Missing GEMINI_API_KEY. Copy .env.example to .env, add key.", file=sys.stderr)
-    sys.exit(1)
 
 
 def build_crew(model_name: str) -> Crew:
@@ -86,6 +83,10 @@ def main():
     parser.add_argument("--model", default=MODEL_NAME, help=f"LLM model id (default: {MODEL_NAME})")
     parser.add_argument("-o", "--output", help="Output file path (default: output/<slug>-<timestamp>.md)")
     args = parser.parse_args()
+
+    if not GEMINI_API_KEY:
+        print("Missing GEMINI_API_KEY. Copy .env.example to .env, add key.", file=sys.stderr)
+        sys.exit(1)
 
     topic = args.topic or input("Enter blog topic: ").strip()
     if not topic:

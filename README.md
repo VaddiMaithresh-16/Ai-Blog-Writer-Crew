@@ -13,8 +13,8 @@ Agents: Content Strategist -> Blog Writer -> Editor. Sequential process. Output 
 
 **Option A — Git**
 ```bash
-git https://github.com/VaddiMaithresh-16/Ai-Blog-Writer-Crew.git
-cd AI-Blog-Writer-Crew
+git clone https://github.com/MaithreshVaddi-27/Ai-Blog-Writer-Crew.git
+cd Ai-Blog-Writer-Crew
 ```
 
 **Option B — ZIP**
@@ -86,13 +86,14 @@ Each run writes to `output/<topic-slug>-<timestamp>.md` unless `-o` given, so pa
 ## Project structure
 
 ```
-blog-writing-crew/
+Ai-Blog-Writer-Crew/
 ├── crew.py           # agents, tasks, crew, CLI
 ├── requirements.txt
 ├── .env.example
 ├── .env              # your key, git-ignored, never commit
 ├── output/           # generated posts land here
-└── README.md
+├── README.md
+└── LICENSE
 ```
 
 ## Troubleshooting
@@ -108,3 +109,7 @@ blog-writing-crew/
 ## Security note
 
 `.env` holds real secret, gitignored already. Never zip, commit, or share it. If a key ever leaks (posted, committed, zipped and sent somewhere), revoke it immediately in Google AI Studio and issue new one.
+
+## License
+
+MIT — see [LICENSE](LICENSE).
